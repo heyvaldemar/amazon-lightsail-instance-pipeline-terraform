@@ -7,7 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Changed
+
+- **`hashicorp/aws` 6.74.0 → 6.75.0.** The constraint and the lockfile moved together, and the lockfile carries all four platforms it covered before. `terraform validate` ran against the new provider before this landed — that is what catches an argument it renamed or removed.
+
+### Security
+
+- **`hashicorp/terraform:1.17` was rebuilt upstream**; the pin moved from `sha256:6e9c1e647c31…` to `sha256:6d6999dfef9c…`. Same version, same tag, a rebuilt binary — the one that formats, validates and lints this configuration.
 
 ## [1.2.9] - 2026-11-28
 
